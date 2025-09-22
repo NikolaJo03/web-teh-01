@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Rang-ista</title>
+</head>
+<body class="basic">
+        <header>
+    <h1>GEJMING KVIZ</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Početna stranica</a></li>
+            <li><a href="pravila.html">Pravila</a></li>
+            <li><a href="rang_lista.html">Rang Lista</a></li>
+            <li><a href="o_autoru.html">O Autoru</a></li>
+        </ul>
+    </nav>
+<main>
+    <h2>Rang-lista</h2>
+    <table id="rangTabela">
+        <thead>
+            <tr>
+                <th>Rang</th>
+                <th>Ime</th>
+                <th>Rezultat</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</main>
+    <script>
+    let rangLista = JSON.parse(localStorage.getItem('rangLista')) || [];
+    rangLista.sort((a, b) => b.rezultat - a.rezultat);
+    let tbody = document.querySelector("#rangTabela tbody");
+    rangLista.forEach((igrac, index) => {
+        let tr = document.createElement("tr");
+        tr.innerHTML = `
+            <td>${index + 1}</td>
+            <td>${igrac.ime}</td>
+            <td>${igrac.rezultat}</td>
+        `;
+        tbody.appendChild(tr);
+    });
+</script>
+    <footer><p>&copy; Gejming kviz - Sva prava zadržana</p></footer>
+</body>
+</html>

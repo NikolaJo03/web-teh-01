@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Početna Stranica</title>
+    <link rel="stylesheet" href="CSS/kviz.css">
+</head>
+<body>
+
+<header>
+    <h1>GEJMING KVIZ</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Početna stranica</a></li>
+            <li><a href="pravila.html">Pravila</a></li>
+            <li><a href="rang_lista.html">Rang Lista</a></li>
+            <li><a href="o_autoru.html">O Autoru</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="kviz-container">
+        <div class="timer">Preostalo vreme: <span id="time">60</span> sekundi</div>
+        <div class="score">Tačni odgovori: <span id="correct-count">0</span></div>
+
+        <!-- Pitanje 1-->
+        <div class="pitanje" data-type="radio" data-answer="A">
+            <p>1. Pogodi igru na osnovu slike:</p>
+    <div style="display: flex; align-items: center;">
+        <div>
+            <label><input type="radio" name="q1" value="A"> Portal</label><br>
+            <label><input type="radio" name="q1" value="B"> Half-Life</label><br>
+            <label><input type="radio" name="q1" value="C"> Doom</label>
+        </div>
+        <img src="./Slike/portal.jpg" alt="Slika igre" style="width:150px; margin-left: 20px;">
+    </div>
+
+        </div>
+
+        <!-- Pitanje 2 -->
+        <div class="pitanje" data-type="select" data-answer="C">
+            <p>2. Koji je glavni lik u igri "Legend of Zelda"?</p>
+            <select name="q2">
+                <option value="">--Izaberi--</option>
+                <option value="A">Zelda</option>
+                <option value="B">Ganon</option>
+                <option value="C">Link</option>
+            </select>
+        </div>
+
+        <!-- Pitanje 3 -->
+        <div class="pitanje" data-type="input" data-answer="Minecraft">
+            <p>3. U kojoj igri igrač postavlja blokove da gradi svet?</p>
+            <input type="text" name="q3" placeholder="Unesi odgovor">
+        </div>
+
+        <!-- Pitanje 4 -->
+        <div class="pitanje" data-type="radio" data-answer="B">
+            <p>4. Koja igra je poznata po borbama između Operatora i Counter-Terrorista?</p>
+            <label><input type="radio" name="q4" value="A"> Valorant</label><br>
+            <label><input type="radio" name="q4" value="B"> Counter-Strike</label><br>
+            <label><input type="radio" name="q4" value="C"> Overwatch</label>
+        </div>
+
+        <!-- Pitanje 5 -->
+        <div class="pitanje" data-type="select" data-answer="B">
+            <p>5. Koja igra ima svet pod nazivom "Azeroth"?</p>
+            <select name="q5">
+                <option value="">--Izaberi--</option>
+                <option value="A">Elder Scrolls</option>
+                <option value="B">World of Warcraft</option>
+                <option value="C">Final Fantasy</option>
+            </select>
+        </div>
+
+        <button id="zavrsi">Proveri odgovore</button>
+    </div>
+</main>
+
+<footer style="color: white;">
+    <p>&copy; Gejming kviz - Sva prava zadržana</p>
+</footer>
+
+<script src="./JS/kviz.js"></script>
+</body>
+</html>
